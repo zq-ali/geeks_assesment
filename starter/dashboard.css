@@ -1,0 +1,44 @@
+:root {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #202a31;
+  background: #f3f5f3;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(1200px, calc(100% - 32px)); margin: 32px auto; }
+header, .toolbar, .edit-heading, .page { display: flex; align-items: center; gap: 12px; }
+header, .edit-heading { justify-content: space-between; }
+header { border-bottom: 1px solid #cbd5cf; padding-bottom: 20px; }
+h1 { font-family: Georgia, serif; font-size: clamp(2.4rem, 5vw, 3.6rem); margin: 0; letter-spacing: -.04em; }
+h2 { font-size: 1rem; margin: 0 0 14px; }
+h2 span { font-size: .78rem; font-weight: 400; margin-left: 6px; color: #52625b; }
+header p { margin: 4px 0 0; color: #52625b; }
+.status { text-transform: capitalize; background: #e2ede6; color: #234f39; padding: 6px 12px; border-radius: 16px; white-space: nowrap; font-size: .82rem; }
+.toolbar { justify-content: flex-end; margin: 20px 0; }
+select { color: inherit; border: 1px solid #aebcb3; background: white; border-radius: 6px; padding: 7px 12px; font: inherit; }
+.overview, .details { display: grid; gap: 16px; margin-bottom: 16px; }
+.overview { grid-template-columns: 1fr 2fr; }
+.details { grid-template-columns: 2fr 3fr; align-items: start; }
+.panel { min-width: 0; background: white; border: 1px solid #d5dfd8; border-radius: 10px; padding: 20px; }
+.pulse { background: #eaf2ed; }
+.pulse p { margin: 0; line-height: 1.5; }
+.metric { color: #1b633f; font-size: 2.6rem; line-height: 1; font-variant-numeric: tabular-nums; }
+.ranking, .feed { margin: 0; padding: 0; list-style: none; }
+.ranking li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 5px 12px; padding: 8px 0; }
+.page { flex-wrap: wrap; gap: 3px 8px; }
+.page a { color: #1b633f; text-underline-offset: .16em; }
+.bar { grid-column: 1 / -1; height: 5px; background: #eaf2ed; border-radius: 6px; overflow: hidden; }
+.bar div { height: 100%; background: #438564; }
+.feed { max-height: 560px; overflow-y: auto; }
+.feed li { padding: 10px 8px 10px 0; border-top: 1px solid #e7eee9; }
+.feed p { margin: 5px 0 0; }
+.feed strong, .page strong, .pulse p, .feed p { overflow-wrap: anywhere; }
+small, time, .empty { color: #52625b; font-size: .82rem; }
+time { flex-shrink: 0; }
+.flag { color: #793707; padding: 6px 8px; background: #fff0dd; border-radius: 4px; }
+@media (max-width: 680px) {
+  .overview, .details { grid-template-columns: 1fr; }
+  main { margin-top: 20px; }
+}

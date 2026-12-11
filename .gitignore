@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.npm-cache/
+.python-runtime/
+.python-runtime.zip
+WikiPulse_Brief.pdf
+playwright-report/
+test-results/
+.playwright-browsers/
